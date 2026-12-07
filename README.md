@@ -319,6 +319,7 @@ Compare programs by their reported commission structures and attribution windows
 | [Fair Value Calculator](https://www.fairvalue-calculator.com/) — stock valuation tool | 30% of every net payment (excl. VAT), recurring for as long as the referred customer keeps paying; refunds deducted; monthly PayPal payout from €25 (checked 2026-10-29) | 90 days; or referral code entered at signup | [Apply Here](https://www.fairvalue-calculator.com/affiliate-program#anmelden) |
 
 “For life” describes the reported recurring commission arrangement; it does not guarantee income or override the program's current terms.
+| [IMBA Wallet CPA](https://cpa.imbawallet.com/) | 40% lifetime revenue share on referred users' spend across virtual Visa/Mastercard cards, global eSIMs, and digital gift cards; 50 USDT (TRC-20) min payout within 24h (checked 2026-12-07) | 30 days | [Apply Here](https://cpa.imbawallet.com/) |
 
 ## How to get started
 
