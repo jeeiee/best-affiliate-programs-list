@@ -317,6 +317,7 @@ Compare programs by their reported commission structures and attribution windows
 | [Newly](https://newly.app/affiliates) | 60% of each referred new customer's revenue, recurring for their first 6 months | 30 days | [Apply Here](https://newly.app/affiliates/join) |
 | [HOL Guard](https://hol.org/guard) | 25% recurring on qualifying net subscription revenue for each referred paid customer's first 12 months (checked 2026-10-28) | Not publicly stated | [Apply Here](https://hol.org/guard/affiliates/apply) |
 | [Fair Value Calculator](https://www.fairvalue-calculator.com/) — stock valuation tool | 30% of every net payment (excl. VAT), recurring for as long as the referred customer keeps paying; refunds deducted; monthly PayPal payout from €25 (checked 2026-10-29) | 90 days; or referral code entered at signup | [Apply Here](https://www.fairvalue-calculator.com/affiliate-program#anmelden) |
+| [Fous](https://fous.com) | 80% of Fous margin (payment minus cost to serve, excl. tax) recurring for each referred customer's first 12 months; $50 min payout via Stripe (US) or bank transfer (checked 2026-12-10) | 90 days; company registration or signup attribution | [Apply Here](https://partners.fous.com) ([Terms](https://partners.fous.com/terms)) |
 
 “For life” describes the reported recurring commission arrangement; it does not guarantee income or override the program's current terms.
 
