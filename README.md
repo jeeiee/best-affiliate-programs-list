@@ -54,6 +54,11 @@ These examples help you choose a niche before exploring the larger table. Descri
   - **Commission Rate**: Varies by category and sale amount.
   - **Sign-Up Link**: [eBay Partner Network](https://partnernetwork.ebay.com/)
 
+- **Crisplo Partner Program**
+  - **Description**: Unified partner program across 7 browser-local B2B e-commerce, US tariff/EU EPR compliance, and ADA/WCAG tools (AdPack, TareLedger, RowLatch, US Tariff Audit Pro, Driftport, CivicReflow, ACRDraft).
+  - **Commission Rate**: 30% recurring on all monthly/annual renewals + 30% one-time on packs/lifetime unlocks (30-day cookie, 14-day refund clearance buffer via Freemius).
+  - **Sign-Up Link**: [Crisplo Partner Program](https://crisplo.com/partners)
+
 ### Web Hosting
 
 - **Bluehost Affiliate Program**
